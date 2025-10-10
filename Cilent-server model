@@ -1,0 +1,4 @@
+client asks data(requests) from the server (response) which gives validation to client gives the data to the client
+example:The customer goes to the barista and places an order for a coffee. The barista prepares the coffee and hands it back to the customer. 
+This describes how the client places the request, and the server responds.
+when you use the services from the cloud you can pay only to the used service
