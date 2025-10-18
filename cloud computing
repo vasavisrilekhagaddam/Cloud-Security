@@ -1,0 +1,27 @@
+Cloud computing :
+On demand servicec that delivers it resources over internet with pay-as-you-go pricing service
+on demand-user wants
+delivers IT resources - concepts of AWS
+over internet- Accessing resources around the world
+pay-as-you-go - you can pay pay what you used
+
+3 type of deployment type
+cloud-based - You didn't own the server but taking a part of internet to have it exmaple - netflix (rent a gaint space, shared the office at big sky scraper)
+on-permises - everything on your own - example- bank - you are developing a company inside of your house
+hybrid - you have your things and some of them can be shared or rented out example - rental store - you can have your server , use the cloud for other things
+
+Key benefits of cloud computing:
+1.trade fixed expense of variable expose(investment)
+2.Benefit from massive economies of scle(bult items purcase)
+3.Stop guessing capacity(storage)
+4.INcrease speed and agility (application speed and availability)
+5.Stop spending money running and mainataining data(physical data centers)
+6, go gobal in minutues(steup own infrastruture)
+
+High availiability(hz)
+Fault torlence
+Aws shared Responisbility:
+This model helps to create a functional cloud environment in between aws and cutmer
+responisbility is shared by aws and custmer
+security in the cloud by custmer - custmer data, client-end data
+security of the cloud - AWS - encryption,protection,physical network,firewalls
